@@ -1,5 +1,7 @@
 # Bank Registration App
 
+![Bank Registration UI](screenshots/bank_registration_ui.png)
+
 A professional Android application designed for a seamless bank registration experience. This project demonstrates modern Android development practices, focusing on a clean UI, reactive state management, and robust input validation.
 
 ## 🚀 Features
